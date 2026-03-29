@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StayEase – Sign Up</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <style>
+
+    * { box-sizing: border-box; }
+
+    .page {
+      min-height: calc(100vh - 64px);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .left {
+      background: #3d332d;
+      padding: 60px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .left h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 38px;
+      color: #f8f6f2;
+      margin-bottom: 14px;
+      line-height: 1.2;
+    }
+    .left h2 span { color: #a67c52; } /* Earthy Clay Color */
+    .left p {
+      font-size: 15px;
+      color: rgba(248,246,242,0.6);
+      line-height: 1.7;
+      margin-bottom: 30px;
+      max-width: 400px;
+    }
+    .left img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .right {
+      background: #f8f6f2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+    .form-box {
+      width: 100%;
+      max-width: 420px;
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    }
+    .form-box h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      color: #3d332d;
+      margin-bottom: 8px;
+    }
+    .form-box .tagline { font-size: 14px; color: #8a7a6a; margin-bottom: 24px; }
+
+    .fg { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+    .fg label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #8a7a6a;
+      font-weight: 600;
+    }
+    .fg input {
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 12px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 14px;
+      outline: none;
+      transition: border 0.3s;
+    }
+    .fg input:focus { border-color: #a67c52; }
+
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+
+    .btn-submit {
+      width: 100%;
+      padding: 14px;
+      margin-top: 10px;
+      background: #3d332d;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .btn-submit:hover { background: #a67c52; }
+
+    .note { font-size: 12px; color: #aaa; text-align: center; margin-top: 16px; line-height: 1.5; }
+
+    @media (max-width: 900px) {
+      .page { grid-template-columns: 1fr; }
+      .left { display: none; } /* Hide heavy image side on mobile */
+      .right { min-height: 80vh; }
+    }
+
+    @media (max-width: 480px) {
+      .two-col { grid-template-columns: 1fr; gap: 0; } /* Stack First/Last name on tiny screens */
+      .form-box { padding: 30px 20px; border-radius: 0; box-shadow: none; background: transparent; }
+      .right { background: white; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="client.html" class="logo">Stay<span>Ease</span></a>
+  <ul>
+    <li><a href="client.html">Home</a></li>
+    <li><a href="client.html#hotels">Hotels</a></li>
+    <li><a href="client.html#rooms">Rooms</a></li>
+    <li><a href="client.html#reservation">Reserve</a></li>
+  </ul>
+  <a href="client.html" class="nav-btn">Back to site</a>
+</nav>
+
+<div class="page">
+  <div class="left">
+    <h2>Your next great <span>stay</span> starts here</h2>
+    <p>Create an account to book hotels, manage your reservations, and access exclusive member discounts of up to 30% off.</p>
+    <img src="photo8.png" alt="Hotel lobby"/>
+  </div>
+
+  <div class="right">
+    <div class="form-box">
+      <h3>Create account</h3>
+      <p class="tagline">Fill in the details below to get started</p>
+      <form action="#" method="post">
+        <div class="two-col">
+          <div class="fg"><label>First Name</label><input type="text" name="first_name" placeholder="Jean" required/></div>
+          <div class="fg"><label>Last Name</label><input type="text" name="last_name" placeholder="Dupont" required/></div>
+        </div>
+        <div class="fg"><label>Email Address</label><input type="email" name="email" placeholder="you@example.com" required/></div>
+        <div class="fg"><label>Phone Number</label><input type="tel" name="phone" placeholder="+212 6 00 000 000"/></div>
+        <div class="fg"><label>Password</label><input type="password" name="password" placeholder="Min. 8 characters" required/></div>
+        <div class="fg"><label>Confirm Password</label><input type="password" name="confirm" placeholder="Repeat your password" required/></div>
+        <button type="submit" class="btn-submit">Create Account</button>
+      </form>
+      <p class="note">A verification email will be sent to activate your account.</p>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

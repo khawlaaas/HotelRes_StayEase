@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StayEase – Find Your Stay</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <style>
+    .hero {
+      background: linear-gradient(135deg, #3d332d, #5c4d44);
+      padding: 90px 40px;
+      text-align: center;
+      color: #f8f6f2;
+    }
+    .hero p.tag {
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #a67c52;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 46px;
+      margin-bottom: 14px;
+      line-height: 1.2;
+    }
+    .hero h1 span { color: #a67c52; }
+    .hero p.desc {
+      font-size: 15px;
+      color: rgba(248,246,242,0.6);
+      max-width: 420px;
+      margin: 0 auto 30px;
+      line-height: 1.7;
+    }
+    .hero-btns {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn-ghost {
+      color: #f8f6f2;
+      border: 1px solid rgba(248,246,242,0.35);
+      padding: 10px 22px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .btn-ghost:hover { border-color: #a67c52; color: #a67c52; }
+    @media (max-width: 600px) { .hero { padding: 60px 24px; } .hero h1 { font-size: 32px; } .hero-btns { flex-direction: column; align-items: center; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="logo">Stay<span>Ease</span></a>
+  <ul>
+    <li><a href="#hotels">Hotels</a></li>
+    <li><a href="#rooms">Rooms</a></li>
+    <li><a href="#discounts">Discounts</a></li>
+    <li><a href="#reservation">Reserve</a></li>
+  </ul>
+  <a href="signup.html" class="nav-btn">Sign Up</a>
+</nav>
+
+
+<div class="search-bar">
+  <form action="#" method="get">
+    <div class="sf" style="flex:2"><label>Destination</label><input type="text" placeholder="City or hotel name…"/></div>
+    <div class="sf"><label>Check-in</label><input type="date"/></div>
+    <div class="sf"><label>Check-out</label><input type="date"/></div>
+    <div class="sf"><label>Stars</label><select><option>Any rating</option><option>5 Stars</option><option>4 Stars</option><option>3 Stars</option></select></div>
+    <div class="sf"><label>Room Type</label><select><option>Any type</option><option>Standard</option><option>Deluxe</option><option>Suite</option><option>Penthouse</option></select></div>
+    <button type="submit" class="btn-search">Search</button>
+  </form>
+</div>
+
+
+<section class="hero">
+  <p class="tag">Hotel Reservations</p>
+  <h1>Find your perfect <span>stay</span>,<br/>anywhere in the world</h1>
+  <p class="desc">Search hotels, check availability, book rooms, and manage your reservations all in one place.</p>
+  <div class="hero-btns">
+    <a href="#hotels" class="btn-gold">Browse Hotels</a>
+    <a href="signup.html" class="btn-ghost">Create Account</a>
+  </div>
+</section>
+
+<div id="hotels">
+  <div class="section">
+    <h2>Hotels Near You</h2>
+    <p class="sub">Highly rated by guests based on your location.</p>
+    <div class="hotels-grid">
+
+      <div class="hotel-card">
+        <img src="photo1.png" alt="Le Grand Palais"/>
+        <div class="card-body">
+          <div class="loc">Paris, France — ★★★★★</div>
+          <h3>Le Grand Palais</h3>
+          <p>Iconic address near the Champs-Élysées. Classic architecture and comfort.</p>
+          <div class="card-footer">
+            <div class="price">$420 <small>/night</small></div>
+            <a href="#reservation" class="btn-dark">Reserve</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <img src="photo2.png" alt="Riad Essaouira"/>
+        <div class="card-body">
+          <div class="loc">Marrakech, Morocco — ★★★★</div>
+          <h3>Riad Essaouira</h3>
+          <p>An intimate riad in the medina. Mosaic courtyards and authentic hospitality.</p>
+          <div class="card-footer">
+            <div class="price">$185 <small>/night</small></div>
+            <a href="#reservation" class="btn-dark">Reserve</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <img src="photo3.png" alt="The Harbour View"/>
+        <div class="card-body">
+          <div class="loc">Lisbon, Portugal — ★★★★★</div>
+          <h3>The Harbour View</h3>
+          <p>Above the Tagus estuary. Portuguese heritage meets modern design and panoramic views.</p>
+          <div class="card-footer">
+            <div class="price">$310 <small>/night</small></div>
+            <a href="#reservation" class="btn-dark">Reserve</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div id="rooms">
+  <div class="section">
+    <h2>Room Types</h2>
+    <p class="sub">Pick the room that fits your stay.</p>
+    <div class="rooms-grid">
+
+      <div class="room-card">
+        <img src="photo4.png" alt="Standard Room"/>
+        <div class="room-body">
+          <div class="tag">Standard</div>
+          <h3>Comfort Room</h3>
+          <p>King bed · WiFi · City view · Bath</p>
+          <div class="room-footer">
+            <div class="room-price">$120 <small>/night</small></div>
+            <a href="#reservation" class="btn-dark">Select</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="room-card">
+        <img src="photo5.png" alt="Deluxe Suite"/>
+        <div class="room-body">
+          <div class="tag">Deluxe</div>
+          <h3>Deluxe Suite</h3>
+          <p>King bed · Breakfast included · Pool access · Sea view</p>
+          <div class="room-footer">
+            <div class="room-price">$220 <small>/night</small></div>
+            <a href="#reservation" class="btn-dark">Select</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="room-card">
+        <img src="photo6.png" alt="Executive Suite"/>
+        <div class="room-body">
+          <div class="tag">Suite</div>
+          <h3>Executive Suite</h3>
+          <p>2 beds · Minibar · Spa access · Mountain view</p>
+          <div class="room-footer">
+            <div class="room-price">$380 <small>/night</small></div>
+            <a href="#reservation" class="btn-dark">Select</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="room-card">
+        <img src="photo7.png" alt="Grand Penthouse"/>
+        <div class="room-body">
+          <div class="tag">Penthouse</div>
+          <h3>Grand Penthouse</h3>
+          <p>3 bedrooms · Kitchen · Private pool · Panoramic view</p>
+          <div class="room-footer">
+            <div class="room-price">$850 <small>/night</small></div>
+            <a href="#reservation" class="btn-dark">Select</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div id="discounts">
+  <div class="section">
+    <h2>Current Discounts</h2>
+    <p class="sub">Use these codes at checkout to save on your booking.</p>
+    <div class="disc-grid">
+      <div class="disc-card">
+        <div class="pct">20%</div>
+        <h4>Students</h4>
+        <p>Book 30+ days in advance and save 20% on any room type.</p>
+        <span class="disc-code">STUDENT20</span>
+      </div>
+      <div class="disc-card">
+        <div class="pct">15%</div>
+        <h4>Weekend Getaway</h4>
+        <p>Save 15% on Friday to Sunday stays. Valid on all rooms.</p>
+        <span class="disc-code">WKND15</span>
+      </div>
+      <div class="disc-card">
+        <div class="pct">30%</div>
+        <h4>Loyalty Reward</h4>
+        <p>Returning guests get 30% off their next confirmed stay.</p>
+        <span class="disc-code">LOYAL30</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div id="reservation">
+  <div class="section">
+    <h2>Make a Reservation</h2>
+    <p class="sub">Fill in your details and confirm your booking. A confirmation email will be sent to you.</p>
+    <div class="res-layout">
+
+      <div class="res-form">
+        <h3>Guest Details</h3>
+        <div class="two-col">
+          <div class="fg"><label>First Name</label><input type="text" placeholder="Khawla"/></div>
+          <div class="fg"><label>Last Name</label><input type="text" placeholder="EL HAMDI"/></div>
+        </div>
+        <div class="two-col">
+          <div class="fg"><label>Email</label><input type="email" placeholder="example@email.com"/></div>
+          <div class="fg"><label>Phone</label><input type="tel" placeholder="+212 6 00 000 000"/></div>
+        </div>
+
+        <h3>Stay Details</h3>
+        <div class="two-col">
+          <div class="fg"><label>Check-in</label><input type="date"/></div>
+          <div class="fg"><label>Check-out</label><input type="date"/></div>
+        </div>
+        <div class="two-col">
+          <div class="fg"><label>Room Type</label><select><option>Standard Room – $120/night</option><option>Deluxe Suite – $220/night</option><option>Executive Suite – $380/night</option><option>Grand Penthouse – $850/night</option></select></div>
+          <div class="fg"><label>Meal Plan</label><select><option>No meals</option><option>Breakfast only</option><option>Half board</option><option>Full board</option></select></div>
+        </div>
+        <div class="fg"><label>Discount Code</label><input type="text" placeholder="e.g.STUDENT20"/></div>
+
+        <h3>Payment</h3>
+        <div class="two-col">
+          <div class="fg"><label>Card Number</label><input type="text" placeholder="4242 4242 4242 4242"/></div>
+          <div class="fg"><label>Cardholder Name</label><input type="text" placeholder="Khawlaaa"/></div>
+        </div>
+        <div class="two-col">
+          <div class="fg"><label>Expiry</label><input type="text" placeholder="MM / YY"/></div>
+          <div class="fg"><label>CVV</label><input type="text" placeholder="•••"/></div>
+        </div>
+        <div class="cancel-note"><strong>Cancellation Policy:</strong> Free cancellation up to 48 hours before check-in. Within 48 hours a 15% fee applies.</div>
+      </div>
+
+
+    </div>
+  </div>
+</div>
+</body>
+</html>
